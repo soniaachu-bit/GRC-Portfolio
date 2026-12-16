@@ -1,1 +1,79 @@
 
+## Executive Summary
+
+Niger Delta Energy Ltd. has experienced several information-security challenges over the past year, including:
+
+- Employees receiving suspicious phishing emails.
+- Inconsistent access management across departments.
+- Limited documentation of information-security policies and procedures.
+- Inconsistent security assessments of third-party vendors.
+- Unclear procedures for reporting and responding to security incidents.
+- Management concerns about protecting confidential business and operational information.
+
+This assessment was conducted to identify gaps between the organization's current information security practices and ISO 27001 requirements and controls.
+
+## Company Background
+
+Company: Niger Delta Energy Ltd.
+Industry: Oil and Gas — Upstream Headquarters: Port Harcourt, Nigeria Employees: 500
+Locations: Headquarters and three field offices Assigned role: Junior GRC Analyst
+
+## Assessment Objective
+
+The objective of the assessment is to:
+
+1. Identify gaps between the organization’s information security practices and ISO 27001 requirements and controls.
+2. Determine areas requiring improvement.
+3. Recommend practical corrective actions.
+4. Prioritize identified gaps based on risk and business impact.
+
+## Assessment Scope
+
+This ISO/IEC 27001: 2022 gap assessment covers the information security of Niger Delta Energy LTD including its headquarters in Portharcourt and it's field offices in Warri, Bayelsa and Bonny.
+
+The assessment includes the Information Technology, Human Resources, Finance, Procurement, Operations and Legal Compliance departments. 
+
+The systems considered within the assessment include corporate email and collaboration platforms, financial and procurement applications, employee database, corporate network infrastructure, employee laptops, cloud storage, backup systems and remote-access technologies. 
+
+The assessment also consider relevant business and information-security processes, including user access management, employee onboarding and offboarding, information-security risk management, incident reporting, vendor security management, security awareness and backup and recovery.
+
+The assessment focuses on evaluating the organization’s current information-security management practices against applicable ISO/IEC 27001:2022 requirements and identifying areas requiring improvement.
+
+## Assessment Criteria
+
+This assessment uses ISO/IEC 27001:2022 as its primary assessment standard.
+
+The assessment will examine the requirements contained in clauses 4-10, covering organizational context, leadership, planning, support, operation, performance evaluation and improvement.
+
+Relevant Annex A controls will also be considered in relation to the organization’s identified information-security risks and risk treatment requirements.
+
+The assessment criteria will be used to evaluate the organization’s existing information-security management practice and identify areas requiring improvement.
+
+
+## Assessment Methodology 
+
+The assessment adopts a structured, evidence-based approach to evaluate Niger Delta Energy LTD's alignment with ISO/IEC 27001:2022
+
+The methodology consist of:
+
+1. Reviewing available organizational documents and information-security records.
+
+2. Identitfying relevant ISO 27001 Requirements and Annex A controls.
+
+
+## Current State Assessment 
+
+
+3. Conducting simulated discussions with relevant departmental representative.
+
+4. Evaluating the organization's stated information-security practices.
+
+5. Comparing the available information against the selected assessment criteria.
+
+6. Documenting identified gaps and observations.
+
+7. Prioritizing findings according to their potential risk and business impact.
+
+8. Developing recommendations and proposed corrective actions. 
+
+
