@@ -60,10 +60,6 @@ The methodology consist of:
 
 2. Identitfying relevant ISO 27001 Requirements and Annex A controls.
 
-
-## Current State Assessment 
-
-
 3. Conducting simulated discussions with relevant departmental representative.
 
 4. Evaluating the organization's stated information-security practices.
@@ -77,3 +73,12 @@ The methodology consist of:
 8. Developing recommendations and proposed corrective actions. 
 
 
+## Current State
+
+The preliminary review of the organization's stated information-security practices identified the following conditions:
+
+1. Access Management: Multiple Factor Authentication is activated for some email accounts but is not implemented across all company's systems.
+
+2. Information-security Policies: An IT acceptable document exists, while the information-security policy is available in draft form.
+
+3. 
