@@ -73,7 +73,7 @@ The methodology consist of:
 8. Developing recommendations and proposed corrective actions. 
 
 
-## Current State
+## Preliminary Review of Current Practices
 
 The preliminary review of the organization's stated information-security practices identified the following conditions:
 
@@ -81,4 +81,18 @@ The preliminary review of the organization's stated information-security practic
 
 2. Information-security Policies: An IT acceptable document exists, while the information-security policy is available in draft form.
 
-3. 
+3. Risk Management: The organization does not have a documented, organization-wide information-security risk assessment process.
+
+4. Incident Management: An incident response procedure is available in draft form.
+
+5. Vendor Management: Procurement maintains a vendor register, but security assessments are not consistently conducted
+
+6. Backup and Recovery: Important business information is backed up, although restoration testing records are incomplete.
+   
+
+## Gap Assessment Matrix
+
+| ISO Reference      |   Requirement    |   Evidence    |  Current State  |  Compliance Status  |  Gap Identified  | Risk & Impact  |  Recommendation       |    Priority      |    
+| ------------------ |  ----------------| --------------| --------------- |  ----------------   |  --------------  |  ------------- | --------------------------|  ----------------|
+
+
