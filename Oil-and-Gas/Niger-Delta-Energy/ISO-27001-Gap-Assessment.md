@@ -92,7 +92,24 @@ The preliminary review of the organization's stated information-security practic
 
 ## Gap Assessment Matrix
 
-| ISO Reference      |   Requirement    |   Evidence    |  Current State  |  Compliance Status  |  Gap Identified  | Risk & Impact  |  Recommendation       |    Priority      |    
-| ------------------ |  ----------------| --------------| --------------- |  ----------------   |  --------------  |  ------------- | --------------------------|  ----------------|
-
-
+<table width="160">
+   <thead>
+      <tr>
+         <th width="140">ISO Reference</th>
+         <th width="250">Requirement</th>
+         <th width="180">Evidence</th>
+         <th width="180">Current State</th>
+         <th width="150">Compliance Status</th>
+         <th width="200">Gap Identified</th>
+         <th width="200">Risk & Impact</th>
+         <th width="220">Recommendation</th>
+         <th width="100">Priority</th>
+      </tr>
+   </thead>
+   <tbody>
+      <tr>
+         <td>Clause 5.2</td>
+         <td>The Organization must establish an information-security policy that meets the requirements of the standard, is approved by management, communicated within the organization and made available to relevant interested parties.</td>
+         <td>NDE-002: Information Security Policy (Draft only).</td>
+         <td>An information security policy has been prepared, but it remains in draft form. Formal management approval and communication to employees have not been demonstrated.</td>
+  
