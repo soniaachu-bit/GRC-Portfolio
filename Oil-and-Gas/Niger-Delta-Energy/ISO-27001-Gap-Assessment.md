@@ -95,21 +95,68 @@ The preliminary review of the organization's stated information-security practic
 <table width="160">
    <thead>
       <tr>
-         <th width="140">ISO Reference</th>
-         <th width="250">Requirement</th>
-         <th width="180">Evidence</th>
-         <th width="180">Current State</th>
-         <th width="150">Compliance Status</th>
-         <th width="200">Gap Identified</th>
-         <th width="200">Risk & Impact</th>
-         <th width="220">Recommendation</th>
-         <th width="100">Priority</th>
+         <th width="10%">Finding ID</th>
+         <th width="12%">ISO Reference</th>
+         <th width="30%">Requirement</th>
+         <th width="18%">Evidence Reviewed</th>
+         <th width="30%">Current State & Compliance Status</th>
       </tr>
    </thead>
    <tbody>
       <tr>
-         <td>Clause 5.2</td>
-         <td>The Organization must establish an information-security policy that meets the requirements of the standard, is approved by management, communicated within the organization and made available to relevant interested parties.</td>
-         <td>NDE-002: Information Security Policy (Draft only).</td>
-         <td>An information security policy has been prepared, but it remains in draft form. Formal management approval and communication to employees have not been demonstrated.</td>
+         <td>G-01</td>
+         <td>Clause 4.3</td>
+         <td>Determine and document the scope and boundaries of the ISMS.</td>
+         <td>Simulated organizational structure and company information.</td>
+         <td>A formal ISMS scope document was not available in the evidence pack. Not Demonstrated.</td>
+      </tr>
+</thead>
+</tbody>
+    <tr>
+       <td>G-02</td>
+       <td>Clause 4.4</td>
+       <td>Establish, implement, maintain, and continually improve an ISMS.</td>
+       <td>NDE-001, NDE-002 and available security-related procedures.</td>
+       <td>Some security practices and documents exist, but evidence of an established organization-wide ISMS was not demonstrated. Not Demonstrated.</td>
+       <tr>
+</thead>
+</tbody>
+   <tr>
+      <td>G-03</td>
+      <td>Clause 5.2</td>
+      <td>Establish, approve and communicate and information security policy.</td>
+      <td>NDE-002: Information Security Policy.</td>
+      <td>An information security policy exists in draft form, but formal approval and communication were not demonstrated. Partially Met.</td>
+   </tr>
+</thead>
+</tbody>
+    <tr>
+       <td>G-04</td>
+       <td>Clause 5.3</td>
+       <td>Assign and communicate an information security  roles and responsibilities.</td>
+       <td>NDE-001: Organizational Structure; management information.</td>
+       <td>IT handles most technical security responsibilities, but a formally appointed Information Security Manager was not identified. Formal assignment of all relevant responsibilities was not demonstrated. Partially Met.</td>
+</tr>
+</thead>
+</tbody>
+    <tr>
+       <td>G-05</td>
+       <td> Clause 6.1.2.3</td>
+       <td>determine and plan appropriate information security treatment.</td>
+       <td> NDE-007 and available information about existing security practices.</td>
+       <td> A documented organization-wide information security risk assessment process or risk register was available.</td>
+    </tr>
+</thead>
+</tbody>
+<tr>
+   <td> G-06</td>
+   <td> Clause 6.2</td>
+   <td> Establish measurable information security objectives and plans to achieve them.</td>
+   <td> NDE-018: Information Security Objectives</td>
+   <td> No documented information security objectives were available. Not Demonstarted.</td>
+   
+   
+
+
+  
   
