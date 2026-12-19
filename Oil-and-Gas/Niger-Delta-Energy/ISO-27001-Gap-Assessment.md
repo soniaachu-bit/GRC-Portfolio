@@ -136,24 +136,69 @@ The preliminary review of the organization's stated information-security practic
        <td>Assign and communicate an information security  roles and responsibilities.</td>
        <td>NDE-001: Organizational Structure; management information.</td>
        <td>IT handles most technical security responsibilities, but a formally appointed Information Security Manager was not identified. Formal assignment of all relevant responsibilities was not demonstrated. Partially Met.</td>
+    </tr>
+</thead>
+</tbody>
+   <tr>
+      <td>G-05</td>
+      <td> Clause 6.1.2</td>
+      <td> Establish and apply a defined information security risk assessment process.</td>
+      <td> NDE-007: Information Security Risk register; management information.</td>
+      <td> No documented organization-wide information security risk asssessment process or risk register was availabled. Not Demonstrated.</td>
 </tr>
 </thead>
 </tbody>
     <tr>
-       <td>G-05</td>
-       <td> Clause 6.1.2.3</td>
-       <td>determine and plan appropriate information security treatment.</td>
+       <td>G-06</td>
+       <td> Clause 6.1.3</td>
+       <td> Determine and plan appropriate information security treatment.</td>
        <td> NDE-007 and available information about existing security practices.</td>
-       <td> A documented organization-wide information security risk assessment process or risk register was available.</td>
+       <td> A documented risk treatment process and treatment plan were not available for review. Not Demonstrated.</td>
     </tr>
 </thead>
 </tbody>
 <tr>
-   <td> G-06</td>
+   <td> G-07</td>
    <td> Clause 6.2</td>
    <td> Establish measurable information security objectives and plans to achieve them.</td>
    <td> NDE-018: Information Security Objectives</td>
    <td> No documented information security objectives were available. Not Demonstarted.</td>
+</tr>
+</thead>
+</tbody>
+<tr>
+   <td>G-08</td>
+   <td>Clause 7.2</td>
+   <td>Determine and ensure the competence required for relevant information security responsibilites.</td>
+   <td>NDE-013: Security Awareness Training Records.</td>
+   <td>Training records exist for some departments but evidence demonstrating competence requirements and their evaluation was not available. Partially Met.</td>
+</tr>
+</thead>
+</tbody>
+<tr>
+   <td>G-09</td>
+   <td>Clause 7.5</td>
+   <td>Control and maintain documented information required by the ISMS</td>
+   <td>NDE-002, NDE-005, NDE-007,NDE-008, NDE-010 and other evidence records.</td>
+   <td>Some relevant documents are available, while several important security documents are missing, incomplete or still in draft form. Partially Met.</td>
+</tr>
+</thead>
+</tbody>
+<tr>
+   <td>G-10</td>
+   <td>Clause 9.2</td>
+   <td> Conduct internal audits at planned intervals to determine whether the ISMS conforms to requirements and is effectively implemented.</td>
+   <td>NDE-014: Internal Audit Reports.</td>
+   <td>General business audits are conducted but evidence of an established ISMS internal audit program was not available. Not Demonstrated.</td>
+</tr>
+</thead>
+</tbody>
+<tr>
+   <td>G-11</td>
+   <td> Clause 9.3</td>
+   <td> Conduct management reviews of the ISMS at planned intervals</td>
+   <td> Management information; NDE-015: Management Review Records</td>
+   <td> No documented schedule or records of formal information security management reviews were available. Not Demonstrated</td>
    
    
 
