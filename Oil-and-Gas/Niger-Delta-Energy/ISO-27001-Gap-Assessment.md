@@ -293,6 +293,110 @@ The preliminary review of the organization's stated information-security practic
       <tr>
          <td>G-01</td>
          <td>A formal ISMS scope document was not available.</td>
+         <td>Unclear ISMS boundaries may result in important departments, locations, systems, or activities being excluded from security management.</td>
+         <td> Define and document the ISMS scope, including relevant departments, locations, systems, interfaces and organizational boundaries.</td>
+         <td>High</td>
+      </tr>
+</thead>
+</tbody>
+<tr>
+   <td>G-02</td>
+   <td>Evidence of an established and maintained organization wide ISMS was not demonstrated.</td>
+   <td>Security activities may remain fragmented, making consistent management and continual improvement difficult.</td>
+   <td>Establish an ISMS framework that connects policies, risk management, responsibilities, controls, monitoring and improvement activities.</td>
+   <td>High</td>
+</tr>
+</thead>
+</tbody>
+   <tr>
+      <td>G-03</td>
+      <td>The information security policy remains in draft form.</td>
+      <td>Employees may lack formally approved and communicated security expectations.</td>
+      <td>Obtain management approval, publish the policy and communicate it to relevant employees and interested parties.</td>
+      <td>High</td>
+   </tr>
+</thead>
+</tbody>
+<tr>
+   <td>G-04</td>
+   <td>Formal information security roles and responsibilities have not been fully demonstrated.</td>
+   <td>Unclear accountability may delay security decisions and leave important responsibilities unassigned.</td>
+   <td>Formally assign information security responsibilities, communicate reporting lines and designate appropriate management oversight.</td>
+   <td>High</td>
+</tr>
+</thead>
+</tbody>
+<tr>
+   <td>G-05</td>
+   <td>A documented organization-wide information security risk assessment process and risk register were unavailable.</td>
+   <td>Important and vulnerabilities may remain unidentified, unassessed or unmanaged.</td>
+   <td>Establish documented risk assessment methodology, define assessment criteria and maintain an information security risk register with assigned risk owners.</td>
+   <td>High</td>
+</tr>
+</thead>
+</tbody>
+<tr>
+   <td>G-06</td>
+   <td>A document risk treatment process and plan were not available.</td>
+   <td>Identified risk may not receive appropriate treatment or be monitored to completion.</td>
+   <td>Develop a risk treatment plan, select appropriate controls, assign responsibilities and document risk acceptance where applicable</td>
+   <td>High</td>
+</tr>
+</thead>
+</tbody>
+   <tr>
+      <td>G-07</td>
+      <td>Documented information security objectives were unavailable.</td>
+      <td>The organization may struggle to measure security performance and determine whether its security program is achieving its intended results.</td>
+      <td>Establish measurable information security objectives, assign owners and define how achievement will m=be monitored.</td>
+      <td>Medium</td>
+   </tr>
+</thead>
+</tbody>
+<tr>
+   <td>G-08</td>
+   <td>Competence requirements and evidence of competence evaluation were not demonstrated.</td>
+   <td>Employees responsible for security activities may not have the knowledge or skills needed to perform their duties effectively.</td>
+   <td>Identify competence requirements for relevant roles, provide appropriate training and retain evidence of competence evaluation</td>
+   <td>Medium</td>
+</tr>
+</thead>
+</tbody>
+<tr>
+   <td>G-09</td>
+   <td>Important security documents are missing, incomplete or remain in draft form.</td>
+   <td>Employees may rely on inconsistent or outdated procedures, weakening the effectiveness of security activities</td>
+   <td>Establish a documented information control process covering approval, version, control, review access and retention.</td>
+   <td>Hgh</td>
+</tr>
+</thead>
+</tbody>
+   <tr>
+      <td>G-10</td>
+      <td>An ISMS internal audit program was not demonstrated.</td>
+      <td>Weakness in the ISMS may remain unidentified because its conformity and effectiveness are not systematically evaluated.</td>
+      <td>Establish an internal audit program with defined scope, criteria, frequency, responsibilities and reporting arrangements</td>
+      <td>High</td>
+   </tr>
+</thead>
+</tbody>
+<tr>
+   <td>G-11</td>
+   <td>Formal management review schedules and records were unavialable</td>
+   <td>Management may not receive consistent information needed to evaluate ISMS performance and make improvement decisions.</td>
+   <td>Establish planned management reviews and retain records of decisions, performance evaluations and improvement actions.</td>
+   <td>High</td>
+</tr>
+</thead>
+</tbody>
+<tr>
+   <td>G-12</td>
+   <td>The asset inventory has not been updated recently.</td>
+   <td>Unrecorded, inaccurate or overlooked assets may not receive appropriate protection.</td>
+   <td>Review and update the asset inventory, assign asset owners and establish a regular review process.</td>
+   <td>High</td>
+</tr>
+   
 
 
   
