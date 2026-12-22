@@ -92,6 +92,7 @@ The preliminary review of the organization's stated information-security practic
 
 ## Gap Assessment Matrix
 
+<h3> Requirements and Current State (T-1)</h3>
 <table width="160">
    <thead>
       <tr>
@@ -199,8 +200,99 @@ The preliminary review of the organization's stated information-security practic
    <td> Conduct management reviews of the ISMS at planned intervals</td>
    <td> Management information; NDE-015: Management Review Records</td>
    <td> No documented schedule or records of formal information security management reviews were available. Not Demonstrated</td>
+</tr>
+</thead>
+</tbody>
+<tr>
+   <td>G-12</td>
+   <td>Annex A 5.9</td>
+   <td> Maintain an inventory of information and other associated assets.</td>
+   <td>NDE-006: Asset inventory</td>
+   <td> An asset inventory exist but it was last updated 18 months ago. its current accuracy was not demonstrated. Partially Met.</td>
+</tr>
+</thead>
+</tbody>
+<tr>
+   <td> G-13</td>
+   <td> Annex A 5.15</td>
+   <td> Establish implement rules for controlling access to information and associated assets.</td>
+   <td>NDE:-017: Access Control Records; simulated incident information</td>
+   <td> Access control records exist for selected systems, but inconsistent access practices, including shared accounts, were identified in the simulated company information. Partially Met.</td>
+</tr>
+</thead>
+</tbody>
+<tr>
+   <td> G-14</td>
+   <td> Annex A 5.16 and 5.18 </td>
+   <td> Manage identities and access rights throughout lifecycle.</td>
+   <td> NDE-004: Employee Onboarding Procedure; NDE-005: Employee Offboarding Procedure; NDE-017; simulated incident information.</td>
+   <td> An onboarding procedure exists but no offboarding procedure was available. A former employee account reportedly remained active after departure. Partially Met.</td>
+</tr>
+</thead>
+</tbody>
+<tr>
+   <td>G-15</td>
+   <td>Annex A 5.19</td>
+   <td>Manage information security risk associated with supplier relationships.</td>
+   <td>NDE-011: Vendor Register; NDE-012: Vendor Security Assessment Records.</td>
+   <td> A vendor register exists but consistent supplier security assessment and review records were not available. Partially Met.</td>
+</tr>
+</thead>
+   </tbody>
+   <tr>
+      <td>G-16</td>
+      <td> Annex A 5.24 and 5.26</td>
+      <td>Plan for, prepare for and respond to information security incidents</td>
+      <td>NDE-008: Incident Response Procedure; simulated incident information.</td>
+      <td>An incident response procedure exist only in draft form. A single documented incident reporting and response process was not demonstrated. Partially Met.</td>
+   </tr>
+</thead>
+</tbody>
+<tr>
+   <td>G-17</td>
+   <td>Annex A 6.3</td>
+   <td>Provide information security awareness, education and training.</td>
+   <td>NDE-013: Security Awareness training Records; management information.</td>
+   <td>Security awareness records exist for some departments but a consistent organization wide awareness program was not demonstrated. Partially Met.</td>
+</tr>
+</thead>
+</tbody>
+<tr>
+   <td>G-18</td>
+   <td>Annex A 8.13</td>
+   <td>Protect information through appropriate backup arrangements.</td>
+   <td>NDE-009: Backup and Recovery Procedure; NDE-010: Backup Testing Records.</td>
+   <td>A backup and recovery procedure exists and important data is backed up. However, backup restoration testing records are incomplete. Partially Met.</td>
+</tr>
+</thead>
+</tbody>
+<tr>
+   <td>G-19</td>
+   <td>Annex A 5.29 and 5.30</td>
+   <td>Maintain information security during disruption and ensure ICT readiness for business continuity.</td>
+   <td>Management information; NDE-016: Business Continuity Plan.</td>
+   <td>Departments have informal continuity arrangements but a documented business continuity plan and supporting ICT readiness evidence were not available. Not Demonstrated.</td>
+</tr>
+</tbody>
+</table>
+
    
-   
+
+<h3>Identified Gaps and Recommended Actions (T-2)</h3>
+<table width="160">
+   <thead>
+      <tr>
+         <th width="10%">Finding ID</th>
+         <th width="12%">Gap Identified</th>
+         <th width="30%">Risk/Potential Impact</th>
+         <th width="18%">Recommended Action</th>
+         <th width="30%">Priority</th>
+      </tr>
+   </thead>
+   <tbody>
+      <tr>
+         <td>G-01</td>
+         <td>A formal ISMS scope document was not available.</td>
 
 
   
