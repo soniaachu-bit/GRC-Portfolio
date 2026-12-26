@@ -396,7 +396,89 @@ The preliminary review of the organization's stated information-security practic
    <td>Review and update the asset inventory, assign asset owners and establish a regular review process.</td>
    <td>High</td>
 </tr>
+</thead>
+</tbody>
+<tr>
+   <td>G-13</td>
+   <td>Access control practices are not consistently demonstrated, and shared accounts were reported.</td>
+   <td>Unauthorized access may occur, and individual user activities may be difficult to trace or investigate.</td>
+   <td>Review access control rules, restrict shared accounts where appropriate and ensure individual accountability through unique user identies.</td>
+   <td>High.</td>
+</tr>
+</thead>
+</tbody>
+<tr>
+   <td>G-14</td>
+   <td>A documented offboarding procedure  is unavailable, and a former employee account remained active after departure.</td>
+   <td>Former employees may retain unauthorized access to company systems, information or applications.</td>
+   <td>Establish a formal offboarding checklist, define account deactivation timelines, revoke access promptly and retain completion records.</td>
+   <td>High</td>
+</tr>
+</thead>
+</tbody>
+<tr>
+   <td>G-15</td>
+   <td>Consistent supplier security assessments and review records were unavialable.</td>
+   <td>Security weakness at third party providers may expose company information and business operations to risk.</td>
+   <td>Introduce risk based supplier security assessments, define security expectations in relevant agreements and conduct periodic reviews.</td>
+   <td>High</td>
+</tr>
+</thead>
+</tbody>
+<tr>   
+   <td>G-16</td>
+   <td>The incident response procedure remains in draft form, and a consistent reporting process was not demostrated.</td>
+   <td>Security incidents may be reported late, handled inconsistently or inadequately documented.</td>
+   <td>Approve and communicate an incident response procedure covering reporting, classification, escalation, response, recovery and lessons learned.</td>
+   <td>High</td>
+</tr>
+</thead>
+</tbody>
+<tr>
+   <td>G-17</td>
+   <td>A consistent organization wide security awareness program was not demonstrated.</td>
+   <td>Employees may be more vulnerable to phishing, social engineering, accidental data disclosure and other security incidents.</td>
+   <td>Establish a recurring awareness program for all relevant employees, supported by training records and effectiveness evaluations.</td>
+   <td>Medium</td>
+</tr>
+</thead>
+</tbody>
+<tr>
+   <td>G-18</td>
+   <td>Backup restoration testing records are incomplete.</td>
+   <td>The organization may be unable to demonstrate that backed up information can be successfully restored when required.</td>
+   <td>Establish a backup testing schedule, conduct restoration tests and retain documented results and corrective actions.</td>
+   <td>High</td>
+</tr>
+</thead>
+</tbody>
+<tr>
+   <td>G-19</td>
+   <td>A documented business continuity plan and supporting ICT readiness evidence were unavailable.</td>
+   <td>Disruptions affecting IT services or operational systems may result in extended downtime and interruption of business activities.</td>
+   <td>Develop and test business continuity arrangements, identify critical ICT services and define recovery requirements and responsibilities.</td>
+   <td>High</td>
+</tr>
+</tbody>
+</table>
+
+### Summary of Key Gap Areas
+
+   The assessment identified the following major areas requiring improvement:
+
+   1. ISMS Governance: Formal scope, policy approval, roles and responsibilities.
+   2. Risk Management: Documented risk assessment and risk treatment processes.
+   3. Access Management: Access control consistency, identity management and employee offboarding.
+   4. Third Party Risk Management: Supplier security assessments and ongoing reviews.
+   5. Incident Management: Formal incident reporting and response arrangements.
+   6. security Awareness: consistent employee training and awareness.
+   7. Business Continuity: Documented continuity arrangements and backup testing.
+   8. Performance Evaluation: Internal audits, management reviews and measurable security objectives.
+
+
+  
    
+ 
 
 
   
